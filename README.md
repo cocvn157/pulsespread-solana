@@ -4,7 +4,7 @@ Built from scratch starting **December 2, 2026** for the Superteam Earn *"Long T
 
 - **Live Trading Desk:** https://cocvn157.github.io/pulsespread-solana/
 - **GitHub Repository:** https://github.com/cocvn157/pulsespread-solana
-- **Demo Video (`1280×720` HD):** Included on the `media` branch (`pulsespread-demo.mp4`, CDN link updated upon push)
+- **Demo Video (`1280×720` HD):** https://cdn.jsdelivr.net/gh/cocvn157/pulsespread-solana@2ce7e89d62d49071e8371b4f2c038c0d7ff6c9b7/pulsespread-demo.mp4
 
 **PulseSpread** solves fragmented Solana DEX execution for long-tail tokens. Instead of routing an entire `$5,000–$100,000` order blindly into a single AMM pool or ignoring cross-venue price dislocation and realized volatility, PulseSpread pulls multi-pool reserves and live 24-hour hourly OHLCV candles from CoinGecko alongside Token-2022 transfer fee telemetry from Solana mainnet RPC to solve an optimal convex multi-pool split, benchmark TWAP slicing schedules, and quantify 95% Liquidity-Adjusted Execution VaR (`LVaR`).
 

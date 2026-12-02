@@ -10,7 +10,7 @@
 
 1. **Upload Demo Video (`<= 3 min` link required):**
    - Local HD file ready: `C:\Users\NITRO\.gemini\antigravity\scratch\pulsespread-solana\demo\pulsespread-demo.mp4`
-   - Direct CDN backup link: `<CDN_VIDEO_URL_AFTER_PUSH>`
+   - Direct CDN backup link: https://cdn.jsdelivr.net/gh/cocvn157/pulsespread-solana@2ce7e89d62d49071e8371b4f2c038c0d7ff6c9b7/pulsespread-demo.mp4
    - Upload `pulsespread-demo.mp4` to Loom, YouTube Unlisted, or X, then paste that URL into Field #2 below.
 
 ---
